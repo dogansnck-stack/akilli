@@ -1,0 +1,6 @@
+{
+  "name": "SınıfTahtası",
+  "description": "Akıllı tahta için günlük öğrenci yoklama, kazanım takibi ve görsel ders özet notları platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
